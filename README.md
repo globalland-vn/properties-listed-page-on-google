@@ -1,4 +1,4 @@
-# <a href='https://globalland.vn/listing' target='_blank'>Global Land Viet Nam </a> Real Estate Portfolio are listed here:
+## 🌏 <a href='https://globalland.vn/property-in-ho-chi-minh' target='_blank'>Global Land Viet Nam </a> - Property Listings are listed Page on Google:
 
 <p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/apartment-ho-chi-minh-for-lease' target='_blank'>Apartment in Ho Chi Minh For lease</a></li></p>
 <p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/serviced-apartment-ho-chi-minh-for-lease' target='_blank'>Serviced Apartment in Ho Chi Minh For lease</a></li></p>
@@ -256,47 +256,3 @@
 <p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/an-khanh/inspire-hub-1-serviced-office-for-lease' target='_blank'>Inspire Hub 1 Serviced Office For lease</a></li></p>
 <p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/sai-gon/g-office-vincom-center-serviced-office-for-lease' target='_blank'>G-Office Vincom Center Serviced Office For lease</a></li></p>
 <p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/khanh-hoi/regus-enterprise-tower-serviced-office-for-lease' target='_blank'>Regus Enterprise Tower Serviced Office For lease</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-an-dong' target='_blank'>Property In An Dong</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-an-khanh' target='_blank'>Property In An Khanh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-an-lac' target='_blank'>Property In An Lac</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-ban-co' target='_blank'>Property In Ban Co</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-ben-thanh' target='_blank'>Property In Ben Thanh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-binh-loi-trung' target='_blank'>Property In Binh Loi Trung</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-binh-quoi' target='_blank'>Property In Binh Quoi</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-binh-thanh' target='_blank'>Property In Binh Thanh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-binh-trung' target='_blank'>Property In Binh Trung</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-cat-lai' target='_blank'>Property In Cat Lai</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-cau-kieu' target='_blank'>Property In Cau Kieu</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-cau-ong-lanh' target='_blank'>Property In Cau Ong Lanh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-chanh-hung' target='_blank'>Property In Chanh Hung</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-cho-lon' target='_blank'>Property In Cho Lon</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-cho-quan' target='_blank'>Property In Cho Quan</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-duc-nhuan' target='_blank'>Property In Duc Nhuan</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-gia-dinh' target='_blank'>Property In Gia Dinh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-go-vap' target='_blank'>Property In Go Vap</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-hiep-binh' target='_blank'>Property In Hiep Binh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-hoa-hung' target='_blank'>Property In Hoa Hung</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-khanh-hoi' target='_blank'>Property In Khanh Hoi</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-long-truong' target='_blank'>Property In Long Truong</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-nhieu-loc' target='_blank'>Property In Nhieu Loc</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-phu-nhuan' target='_blank'>Property In Phu Nhuan</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-phuoc-long' target='_blank'>Property In Phuoc Long</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-sai-gon' target='_blank'>Property In Sai Gon</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-dinh' target='_blank'>Property In Tan Dinh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-hung' target='_blank'>Property In Tan Hung</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-my' target='_blank'>Property In Tan My</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-phu' target='_blank'>Property In Tan Phu</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-son-hoa' target='_blank'>Property In Tan Son Hoa</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-son-nhat' target='_blank'>Property In Tan Son Nhat</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tan-thuan' target='_blank'>Property In Tan Thuan</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tang-nhon-phu' target='_blank'>Property In Tang Nhon Phu</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-tay-thanh' target='_blank'>Property In Tay Thanh</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-thanh-my-tay' target='_blank'>Property In Thanh My Tay</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-trung-my-tay' target='_blank'>Property In Trung My Tay</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-vinh-hoi' target='_blank'>Property In Vinh Hoi</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-xom-chieu' target='_blank'>Property In Xom Chieu</a></li></p>
-<p><li><a href='https://www.google.com/search?q=site%3Ahttps://globalland.vn/ho-chi-minh/property-xuan-hoa' target='_blank'>Property In Xuan Hoa</a></li></p>
-<img width="1604" height="11841" alt="image" src="https://github.com/user-attachments/assets/ab45f2bc-cb97-4df7-ac0c-76ef035f768f" />
-
-<img width="1706" height="5441" alt="image" src="https://github.com/user-attachments/assets/f36ac8c0-7057-4f13-94a1-7ffcd97b212e" />
-
